@@ -88,4 +88,4 @@ eoc.py          # CPU simulator, assembler, and command shell
 
 ## Author
 
-Jack Stecher — Coe College, BS Computer Science
+Jack Stecher — Coe College, BA Computer Science
